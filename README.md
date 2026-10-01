@@ -26,18 +26,18 @@ I build infrastructure tooling, daemons, and data pipelines. Primary language is
 
 <!-- ACTIVITY_START -->
 
-## Recent Activity — September 2026
+## Recent Activity — October 2026
 
 ### Recently pushed
 
 | Repository | Description | Language |
 |---|---|---|
-| [Laotree.github.io](https://github.com/Laotree/Laotree.github.io) | Blog | CSS |
-| [clickhouse-go](https://github.com/Laotree/clickhouse-go) | Golang driver for ClickHouse | Go |
-| [netbird](https://github.com/Laotree/netbird) | Connect your devices into a secure WireGuard®-based overlay network with SSO, MFA and granular access controls. | Go |
-| [uuid-compat-bench](https://github.com/Laotree/uuid-compat-bench) | Benchmark and compatibility testing for UUID implementations in Go and ClickHouse, with bidirectional validation and throughput regression detection. | Go |
+| [homebrew-tap](https://github.com/Laotree/homebrew-tap) | Homebrew tap for verify-networking | Python |
+| [verify-networking-plugin](https://github.com/Laotree/verify-networking-plugin) | Network check before Claude Code starts — DNS, exit IP region, and TCP connectivity with 🟢🟡🔴 status | Rust |
+| [enserie](https://github.com/fdaio/enserie) | P2P overlay: QUIC first, relay fallback, overlay IPs | Go |
+| [tyd](https://github.com/fdaio/tyd) | tyd keeps persistent, remotely attachable terminal sessions on a machine. A daemon holds PTY/shell sessions; a client pairs by token, then creates or attaches. Sessions outlive both the client and the daemon. Remote peers cross an approval gate you control. | Go |
 
-*Auto-generated on 2026-09-01 · [workflow](/.github/workflows/monthly-summary.yml)*
+*Auto-generated on 2026-10-01 · [workflow](/.github/workflows/monthly-summary.yml)*
 
 ![Activity](https://llp-chart.laotree.workers.dev/chart/2f183a4e64493af3.svg)
 

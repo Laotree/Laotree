@@ -26,18 +26,16 @@ I build infrastructure tooling, daemons, and data pipelines. Primary language is
 
 <!-- ACTIVITY_START -->
 
-## Recent Activity — October 2026
+## Recent Activity — November 2026
 
 ### Recently pushed
 
 | Repository | Description | Language |
 |---|---|---|
 | [homebrew-tap](https://github.com/Laotree/homebrew-tap) | Homebrew tap for verify-networking | Python |
-| [verify-networking-plugin](https://github.com/Laotree/verify-networking-plugin) | Network check before Claude Code starts — DNS, exit IP region, and TCP connectivity with 🟢🟡🔴 status | Rust |
-| [enserie](https://github.com/fdaio/enserie) | P2P overlay: QUIC first, relay fallback, overlay IPs | Go |
-| [tyd](https://github.com/fdaio/tyd) | tyd keeps persistent, remotely attachable terminal sessions on a machine. A daemon holds PTY/shell sessions; a client pairs by token, then creates or attaches. Sessions outlive both the client and the daemon. Remote peers cross an approval gate you control. | Go |
+| [onley](https://github.com/fdaio/onley) | Find, deduplicate, and consolidate files across one or many machines. | Go |
 
-*Auto-generated on 2026-10-01 · [workflow](/.github/workflows/monthly-summary.yml)*
+*Auto-generated on 2026-11-01 · [workflow](/.github/workflows/monthly-summary.yml)*
 
 ![Activity](https://llp-chart.laotree.workers.dev/chart/2f183a4e64493af3.svg)
 

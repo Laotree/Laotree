@@ -1,4 +1,4 @@
-# Rui Cheng
+# CHENG Rui
 
 Backend and systems engineer fully remote.
 
@@ -36,8 +36,6 @@ I build infrastructure tooling, daemons, and data pipelines. Primary language is
 | [onley](https://github.com/fdaio/onley) | Find, deduplicate, and consolidate files across one or many machines. | Go |
 
 *Auto-generated on 2026-11-01 · [workflow](/.github/workflows/monthly-summary.yml)*
-
-![Activity](https://llp-chart.laotree.workers.dev/chart/2f183a4e64493af3.svg)
 
 <!-- ACTIVITY_END -->
 

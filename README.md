@@ -26,16 +26,19 @@ I build infrastructure tooling, daemons, and data pipelines. Primary language is
 
 <!-- ACTIVITY_START -->
 
-## Recent Activity — November 2026
+## Recent Activity — December 2026
 
 ### Recently pushed
 
 | Repository | Description | Language |
 |---|---|---|
-| [homebrew-tap](https://github.com/Laotree/homebrew-tap) | Homebrew tap for verify-networking | Python |
-| [onley](https://github.com/fdaio/onley) | Find, deduplicate, and consolidate files across one or many machines. | Go |
+| [nsgo](https://github.com/Laotree/nsgo) | A cross-platform native UI engine with a Go backend: write apps in Go with signals, memos and flexbox layout, and each platform draws with its own native views — iOS, macOS, Windows, Android, Linux and the web |  |
+| [nsh](https://github.com/Laotree/nsh) | Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust. |  |
+| [tyd](https://github.com/fdaio/tyd) | tyd keeps persistent, remotely attachable terminal sessions on a machine. A daemon holds PTY/shell sessions; a client pairs by token, then creates or attaches. Sessions outlive both the client and the daemon. Remote peers cross an approval gate you control. | Go |
 
-*Auto-generated on 2026-11-01 · [workflow](/.github/workflows/monthly-summary.yml)*
+*Auto-generated on 2026-12-01 · [workflow](/.github/workflows/monthly-summary.yml)*
+
+![Activity](https://llp-chart.laotree.workers.dev/chart/2f183a4e64493af3.svg)
 
 <!-- ACTIVITY_END -->
 

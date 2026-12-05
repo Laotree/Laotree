@@ -38,8 +38,6 @@ I build infrastructure tooling, daemons, and data pipelines. Primary language is
 
 *Auto-generated on 2026-12-01 · [workflow](/.github/workflows/monthly-summary.yml)*
 
-![Activity](https://llp-chart.laotree.workers.dev/chart/2f183a4e64493af3.svg)
-
 <!-- ACTIVITY_END -->
 
 ---
